@@ -12,11 +12,11 @@ https://github.com/appium/appium-desktop/releases/tag/v1.8.2
 npm run build:ios-sim
 ```
 
-- Update the absolute path to the bundle in the wdio.conf.js file.
+- Close any open (also called booted) ios simulators
 
 - to start the e2e tests, enter the command:
 
 ```bash
 npm run e2e
 ```
-
+Appium will automatically start the simulator, install the app and run the tests
