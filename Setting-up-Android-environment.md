@@ -1,4 +1,4 @@
-# Setting up your Android development and testing environment
+# Android
 
 ## Install Java JDK
 [Java JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html)
