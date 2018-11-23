@@ -1,12 +1,10 @@
-# Android
-
-## Install Java JDK
+# Install Java JDK
 [Java JDK](https://www.oracle.com/technetwork/java/javase/downloads/jdk11-downloads-5066655.html)
 
-## Install Android SDK
+# Install Android SDK
 [Android studio](https://developer.android.com/studio/)
 
-## Set up the following environment variables
+# Set up the following environment variables
 Replace the paths below with those of your Java JDK and Android SDK installations
 
 ```bash
